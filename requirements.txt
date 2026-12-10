@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic-settings
+python-dotenv
+loguru
+torch
+ultralytics
+onnxruntime
+faiss-cpu
+pytest
+httpx

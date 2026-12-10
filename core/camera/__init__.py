@@ -1,0 +1,1 @@
+# core/camera/__init__.py

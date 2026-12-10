@@ -1,0 +1,9 @@
+[project]
+name = "ai-surveillance-platform"
+version = "0.1.0"
+description = "GPU-accelerated AI surveillance analytics platform"
+authors = [{ name = "Your Name" }]
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

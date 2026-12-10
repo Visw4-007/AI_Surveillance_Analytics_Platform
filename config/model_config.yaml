@@ -1,0 +1,13 @@
+# config/model_config.yaml
+
+detection:
+  confidence: 0.5
+  iou: 0.4
+  image_size: 640
+
+embedding:
+  input_size: 112
+  normalize: true
+
+recognition:
+  similarity_threshold: 0.5
